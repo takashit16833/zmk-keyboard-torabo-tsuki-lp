@@ -17,6 +17,13 @@
 | ]   | Keyboard Backslash and Pipe |
 | /   | Keyboard ForwardSlash and QuestionMark |
 
+### Windows（右親指側 Alt）
+
+Windows 用基本レイヤー（`layer_10`）の右親指側 Alt キーは、物理的な位置を変えず `&kp LALT`（左Altのキーコード）を送信する。
+Windows Terminal で `Ctrl + Alt + C` を使用するとき、右Alt（AltGr）として扱われないようにするための変更。
+Mac 用レイヤーの `RALT`、Windows のほかのキー、Hyper マクロは変更しない。
+有効化にはファームウェアの再ビルドと実機への書き込みが必要。
+
 ### Windows（RDP 仮想デスクトップ）
 
 Windows 用の Hyper レイヤーで、全画面 RDP とローカルの仮想デスクトップを切り替えます。

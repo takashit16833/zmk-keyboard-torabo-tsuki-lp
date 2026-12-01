@@ -270,7 +270,7 @@
                 &trans  &kp Q  &kp L  &kp U  &kp COMMA  &kp DOT  &kp F  &kp W  &kp R  &kp Y  &kp P  &trans
                 &trans  &kp E  &kp I  &kp A  &kp O  &kp MINUS  &trans  &trans  &kp K  &kp T  &kp N  &kp S  &kp H  &trans
                 &trans  &ctrl_or_scroll_toggle LCTRL 11  &mo 14  &mkp LCLK  &kp C  &kp V  &kp RET  &kp TAB  &kp G  &kp D  &kp M  &kp J  &kp B  &trans
-                &trans  &mt LG(LALT) LANG1  &trans  &trans  &trans  &mo 12  &lt 13 SPACE  &kp RALT  &kp RSHIFT  &kp RGUI  &kp X  &kp Z  &kp LANG2  &trans
+                &trans  &mt LG(LALT) LANG1  &trans  &trans  &trans  &mo 12  &lt 13 SPACE  &kp LALT  &kp RSHIFT  &kp RGUI  &kp X  &kp Z  &kp LANG2  &trans
             >;
         };
 
